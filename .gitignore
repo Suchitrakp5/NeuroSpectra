@@ -1,0 +1,156 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# production
+/build
+
+# misc
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+logs
+*.log
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.env
+
+# ============================================
+# BACKEND (Python/ML)
+# ============================================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+mediapipe_env/
+.venv
+
+# ============================================
+# DATA FILES (IMPORTANT - DON'T UPLOAD PATIENT DATA!)
+# ============================================
+
+# Videos
+data/videos/
+uploads/videos/
+*.mp4
+*.avi
+*.mov
+*.webm
+*.mkv
+*.flv
+
+# Audio
+data/audio/
+uploads/audio/
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.flac
+
+# EEG Data
+data/eeg/
+*.edf
+*.fif
+
+# CSV Data (may contain patient info)
+data/*.csv
+
+# Temporary uploads
+uploads/
+tmp/
+temp/
+
+# ============================================
+# MODELS (Large files - optional to exclude)
+# ============================================
+
+# Trained models (can be large)
+model/*.pkl
+model/*.h5
+model/*.pth
+*.pkl
+*.h5
+*.pth
+
+# Model checkpoints
+checkpoints/
+*.ckpt
+
+# ============================================
+# ANALYSIS & REPORTS
+# ============================================
+
+# Test results
+test_results/
+model_performance_report.txt
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# ============================================
+# OTHER
+# ============================================
+
+# Cache
+.cache/
+*.cache
+
+# OS specific
+Thumbs.db
+
+# Temporary files
+*~
+*.swp
+*.swo
+*.tmp
