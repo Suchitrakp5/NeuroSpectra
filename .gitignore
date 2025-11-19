@@ -101,6 +101,7 @@ uploads/audio/
 data/eeg/
 *.edf
 *.fif
+mlservice/data/BCIAUT_P300/
 
 # CSV Data (may contain patient info)
 data/*.csv
